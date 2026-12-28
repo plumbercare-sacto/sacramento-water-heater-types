@@ -1,6 +1,8 @@
 # Tankless Water Heater
 
-![Wall-mounted tankless water heater with a digital temperature display](../images/tankless-water-heater.png)
+![Exploded view of a gas tankless water heater showing the front cover, control board, heat exchanger, burner, fan, insulation, inner casing and mounting bracket](../images/tankless-water-heater.png)
+
+*Exploded view for illustration only. It is simplified, varies from model to model, and is not a certified engineering drawing.*
 
 ## Overview
 
@@ -15,7 +17,20 @@ A tankless water heater, also called an on-demand or instantaneous water heater,
 
 Hot water can continue for as long as you need it, but only up to the unit's maximum flow rate. The water also still has to travel through the pipes, so a tankless heater does not deliver instant hot water at a distant tap unless a recirculation system is added.
 
-## Types
+## Main Components
+
+The illustration shows a gas model. Electric models replace the burner, fan and gas inlet with heating elements.
+
+- **Front cover and inner casing:** Protect the internal parts
+- **Control board:** Reads the sensors and controls ignition, fan speed and temperature
+- **Flow sensor:** Detects water movement and signals the unit to start
+- **Burner:** Burns natural gas or propane to produce heat
+- **Heat exchanger:** Transfers heat from the burner to the water passing through it
+- **Fan (blower):** Supplies combustion air and pushes exhaust out
+- **Gas inlet, cold water inlet and hot water outlet:** Connect the unit to the home
+- **Mounting bracket:** Holds the unit on the wall
+
+## Types and Configurations
 
 - **Gas (natural gas or propane):** Offers higher flow rates and suits whole-house use. It needs proper venting and enough gas supply.
 - **Electric:** Smaller, with no venting required. Whole-house models draw a lot of power and may require an electrical service upgrade.
@@ -43,9 +58,15 @@ Tankless heaters are sized by flow rate, in gallons per minute (GPM), and by tem
 
 Next, subtract the incoming water temperature from your target temperature. If water enters at 60°F and you want 120°F, the unit must provide a 60°F rise at that flow. Sacramento's mild winters help here, because incoming water is warmer than in colder regions. Always size for the coldest month.
 
+## Energy Efficiency and Operating Costs
+
+A tankless unit avoids standby loss, which is the heat a stored tank gives off between uses. Pacific Northwest National Laboratory reports that tankless models can cut water heating energy costs by 5% to 40% compared with a tank that uses the same fuel. The savings depend on the models compared and how much hot water you use.
+
+The same source puts the initial installed cost at roughly 1.5 to 2 times that of a tank model. Condensing gas units cost more again but use less fuel than standard tankless units.
+
 ## Installation Considerations
 
-A licensed plumber should confirm the gas line size, venting route, and electrical supply before you buy. Water heater replacement normally requires a permit, so check with your city or county building department. Ask for isolation valves to be installed, because they make future descaling much easier.
+A licensed plumber should confirm the gas line size, venting route, and electrical supply before you buy. Water heater replacement normally requires a permit, so check with your city or county building department. The City of Sacramento lists water heaters among its minor permits. Homes outside city limits should check with their own city or county. Ask for isolation valves to be installed, because they make future descaling much easier.
 
 ## Maintenance
 
@@ -62,6 +83,23 @@ A licensed plumber should confirm the gas line size, venting route, and electric
 
 If you ever smell gas, leave the building and call your gas utility from outside.
 
+## Expected Lifespan
+
+Tankless water heaters are generally expected to last about 20 years, compared with 10 to 15 years for most storage tanks. Hard water shortens that life if scale is allowed to build up, so regular flushing matters.
+
 ## Who Should Choose It
 
 A tankless water heater is a good fit for homeowners who plan to stay in their home for years, want to save space, and are tired of running out of hot water. If your budget is tight or your home would need major gas or electrical upgrades, a storage tank model may be the more practical choice.
+
+## Related Types
+
+Tankless describes how water is heated, not the fuel. A tankless unit can also be a [Condensing Water Heater](Condensing%20Water%20Heater.md) if it recovers extra heat from the exhaust. For stored hot water, see [Storage Tank Water Heater](Storage%20Tank%20Water%20Heater.md).
+
+## References
+
+- [How Gas Tankless Water Heaters Work](https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/how-it-works), ENERGY STAR: operation and condensing heat exchangers
+- [Gas Tankless Savings and Benefits](https://www.energystar.gov/products/whole_home_tankless_gas_water_heaters/benefits-savings), ENERGY STAR: savings and life expectancy
+- [Gas-Fired Tankless Water Heaters](https://basc.pnnl.gov/resource-guides/gas-fired-tankless-water-heaters), Pacific Northwest National Laboratory: sizing, installation and cost comparison
+- [RE Series Installation and Operation Manual (PDF)](https://media.rinnai.us/salsify_asset/s-4c0f42d2-4a9d-40d2-a189-d4f84bee5509/100000722%2802%29%20RE%20Installation%20and%20Operation%20Manual.pdf), Rinnai: a non-condensing tankless example, including flushing
+- [Energy Saver Guide (PDF)](https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf), U.S. Department of Energy: water heater types, efficiency and lifespan
+- [Minor Permits](https://www.cityofsacramento.gov/community-development/building/permit-services/minor-permits), City of Sacramento: water heater permits
