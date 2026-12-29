@@ -1,0 +1,63 @@
+# Regenerates pdfs/ when the documentation changes.
+# The generator is in a private repository, read with a read-only deploy key.
+name: Generate PDFs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "water-heater-types/**"
+      - "images/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-pdfs
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: macos-latest # has Google Chrome and the Helvetica fonts the PDFs use
+    timeout-minutes: 15
+    steps:
+      - name: Check out the documentation
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          path: sacramento-water-heater-types
+
+      - name: Check out the PDF generator
+        uses: actions/checkout@v7
+        with:
+          repository: plumbercare-sacto/water-heater-pdf-generator
+          ref: main
+          path: water-heater-pdf-generator
+          ssh-key: ${{ secrets.GENERATOR_DEPLOY_KEY }}
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Install dependencies
+        run: python -m pip install -r water-heater-pdf-generator/requirements.txt
+
+      - name: Generate PDFs
+        run: python water-heater-pdf-generator/generate_pdfs.py
+
+      - name: Commit updated PDFs
+        working-directory: sacramento-water-heater-types
+        run: |
+          git add pdfs
+          if git diff --cached --quiet; then
+            echo "PDFs are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update generated PDFs"
+          git pull --rebase origin main
+          git push origin HEAD:main
